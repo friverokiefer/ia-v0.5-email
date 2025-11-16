@@ -1,0 +1,84 @@
+# ==========================================
+# 📦 DEPENDENCIAS Y COMPILADOS
+# ==========================================
+
+# Node.js
+node_modules/
+
+# Directorios de build (Vite / TypeScript)
+dist/
+dist-ssr/
+build/
+
+# Archivos temporales o locales
+*.local
+
+# ==========================================
+# ⚙️ BACKEND
+# ==========================================
+
+# Archivos generados temporalmente
+backend/backend/tmp/
+backend/src/public/generated/
+
+# Archivos de compilación (si se agregan en futuro)
+backend/build/
+
+# Secretos y credenciales
+backend/.secrets/service-account.json   # 🔒 Clave real (NO subir)
+# Mantén la carpeta para incluir el ejemplo
+# backend/.secrets/service-account.example.json se puede subir
+
+# Variables de entorno
+backend/.env
+.env
+.env.*
+!.env.example                            # ✅ Mantén el ejemplo público
+
+# ==========================================
+# 🧰 CACHÉS Y LOGS
+# ==========================================
+
+# Logs generales
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Caches de herramientas
+.vite/
+.v8-compile-cache/
+.npm/
+.cache/
+
+# ==========================================
+# 🧑‍💻 EDITOR / SISTEMA
+# ==========================================
+
+# Archivos de sistema
+.DS_Store
+
+# VSCode y otros editores
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Archivos temporales de Windows o JetBrains
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ==========================================
+# 🚫 OTROS DIRECTORIOS A EXCLUIR
+# ==========================================
+
+# Historia de terminal o comandos
+.history/
+
+# Secretos globales o locales
+/.secrets/

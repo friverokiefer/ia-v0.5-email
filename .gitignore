@@ -1,0 +1,80 @@
+# ========================================
+# DEPENDENCIAS Y DIRECTORIOS GENERADOS
+# ========================================
+
+# Node.js dependencies (frontend y backend)
+node_modules/
+npm-debug.log*
+*.log
+
+# ========================================
+# COMPILACIÓN / BUILD
+# ========================================
+
+# Carpetas generadas por Vite / TypeScript / Build
+dist/
+build/
+frontend/dist/
+backend/dist/
+
+# Archivos generados por scripts internos
+backend/backend/tmp/
+backend/src/public/generated/
+
+# ========================================
+# CACHÉS Y TEMPORALES
+# ========================================
+
+.vite/
+.v8-compile-cache/
+.npm/
+*.js.map
+
+# ========================================
+# VARIABLES DE ENTORNO Y SECRETOS
+# ========================================
+
+# Variables locales y secretos
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+
+# Carpeta de secretos y credenciales (GCP)
+backend/.secrets/
+backend/keys/
+backend/keys/service-account.json
+/.secrets/
+*.json
+
+# ========================================
+# IDE / EDITORES
+# ========================================
+
+.vscode/
+.history
+
+# ========================================
+# CONTENIDO GENERADO AUTOMÁTICAMENTE
+# ========================================
+
+# Archivos o imágenes generadas por scripts
+backend/src/public/generated/
+
+# ========================================
+# MISC
+# ========================================
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# ========================================
+# LOCKFILES RAÍZ
+# ========================================
+
+# Evita subir lockfiles fuera de frontend/backend
+/package-lock.json
+/yarn.lock
+/pnpm-lock.yaml
